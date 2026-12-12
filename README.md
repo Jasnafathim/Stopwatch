@@ -1,7 +1,5 @@
 # Stopwatch Using JavaScript
 
-## Introduction
-
 A stopwatch is a simple JavaScript project that helps to understand how time-based functions work in JavaScript.
 
 In this project, we build a stopwatch with three buttons: Start, Pause, and Reset. HTML is used to create the structure, CSS to style the stopwatch, and JavaScript to implement its functionality.
